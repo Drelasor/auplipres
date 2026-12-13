@@ -1,5 +1,4 @@
 import Navbar from "../../components/layout/Navbar";
-import SheetTest from "../../components/SheetTest";
 import universImage from "@/assets/images/Univers.png";
 
 function Home() {
@@ -7,7 +6,6 @@ function Home() {
     <>
       <main>
           <Navbar />
-          <SheetTest/>
 
 <div className="grid grid-cols-2 auto-rows-[120px] gap-3">
   {/* Bloc image + titre */}
